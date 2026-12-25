@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YQ — YouTube Upload Queue for Creators</title>
+<style>
+  :root{--bg:#09090b;--surface:#111113;--line:rgba(255,255,255,.1);--text:#fafafa;--muted:#a1a1aa;--accent:#ff2442}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Inter","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:40px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+  .brand strong{font:800 22px/1 Arial,sans-serif;letter-spacing:-.5px}
+  nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+  nav a:hover{color:var(--text)}
+  h1{font-size:32px;line-height:1.25;letter-spacing:-.5px;margin:0 0 14px}
+  h2{font-size:19px;margin:32px 0 10px;letter-spacing:-.2px}
+  p,li{color:#d4d4d8}
+  ul{padding-left:20px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:24px}
+  a{color:#fff}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">
+      <svg width="34" height="24" viewBox="0 0 38 30" aria-hidden="true">
+        <rect y="2" width="38" height="26" rx="8" fill="#ff2442"/>
+        <path d="M15 9v12l11-6z" fill="#fff"/>
+      </svg>
+      <strong>YQ</strong>
+    </a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>YQ — Local YouTube Batch Upload &amp; Schedule Tool</h1>
+    <p>YQ is a local desktop utility built for independent music and video creators to prepare video metadata (title, description, tags) and schedule batch uploads of full-length videos and YouTube Shorts directly to their own YouTube channels.</p>
+
+    <div class="card">
+      <h2>How YQ Works</h2>
+      <ul>
+        <li><strong>Local-First Execution:</strong> YQ runs locally on the creator's computer (<code>127.0.0.1</code>) with no cloud backend or third-party data server.</li>
+        <li><strong>Direct YouTube Upload:</strong> Videos are uploaded directly from the creator's device to YouTube using Google's official YouTube Data API v3 resumable upload protocol.</li>
+        <li><strong>Multi-Channel Support:</strong> Creators can connect one or more of their own YouTube channels via Google OAuth 2.0 and explicitly choose the destination channel before uploading.</li>
+      </ul>
+    </div>
+
+    <h2>Google API Permissions Used</h2>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Upload video files and set titles, descriptions, tags, categories, and scheduled publish dates chosen by the user.</li>
+      <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Display the connected channel's name, handle, and profile avatar so the user can confirm they are uploading to the right channel.</li>
+    </ul>
+
+    <h2>Support &amp; Contact</h2>
+    <p>For questions, support, or privacy inquiries, contact <a href="mailto:songkunka@gmail.com">songkunka@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 YQ</span>
+    <span><a href="./privacy.html">Privacy Policy</a></span>
+  </footer>
+</div>
+</body>
+</html>
