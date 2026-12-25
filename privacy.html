@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — YQ</title>
+<style>
+  :root{--bg:#09090b;--surface:#111113;--line:rgba(255,255,255,.1);--text:#fafafa;--muted:#a1a1aa}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Inter","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:40px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+  .brand strong{font:800 22px/1 Arial,sans-serif;letter-spacing:-.5px}
+  nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+  nav a:hover{color:var(--text)}
+  h1{font-size:30px;line-height:1.25;letter-spacing:-.5px;margin:0 0 8px}
+  h2{font-size:19px;margin:30px 0 10px;letter-spacing:-.2px}
+  .date{color:var(--muted);font-size:14px;margin-bottom:28px}
+  p,li{color:#d4d4d8}
+  ul{padding-left:20px}
+  a{color:#fff}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">
+      <svg width="34" height="24" viewBox="0 0 38 30" aria-hidden="true">
+        <rect y="2" width="38" height="26" rx="8" fill="#ff2442"/>
+        <path d="M15 9v12l11-6z" fill="#fff"/>
+      </svg>
+      <strong>YQ</strong>
+    </a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="date">Last updated: December 25, 2026</div>
+
+    <p>This Privacy Policy explains how <strong>YQ</strong> accesses, uses, stores, and protects Google user data when you connect your YouTube channel through Google OAuth 2.0.</p>
+
+    <h2>1. Information We Access</h2>
+    <p>When you authorize YQ with your Google account, YQ requests only the minimum YouTube Data API v3 scopes needed for its functionality:</p>
+    <ul>
+      <li><strong>YouTube Channel Metadata (<code>youtube.readonly</code>):</strong> Your channel ID, channel title, custom handle, and profile thumbnail image, used solely to display your connected channels inside the YQ interface so you can choose the right channel before uploading.</li>
+      <li><strong>YouTube Video Upload (<code>youtube.upload</code>):</strong> Used solely to upload the video files and metadata (title, description, tags, category, audience setting, AI disclosure, and scheduled publish time) that you explicitly submit.</li>
+    </ul>
+
+    <h2>2. Local Storage &amp; Security</h2>
+    <p>YQ operates entirely on your local Windows computer. YQ does <strong>not</strong> run any remote server and does <strong>not</strong> transmit your OAuth tokens, videos, or channel metadata to the developer or any third party.</p>
+    <ul>
+      <li>OAuth refresh tokens and channel names are encrypted locally on your computer using Windows Data Protection API (DPAPI) scoped to your current Windows user account.</li>
+      <li>Upload history, presets, and local drafts remain strictly on your device.</li>
+    </ul>
+
+    <h2>3. Data Sharing &amp; Selling</h2>
+    <p>YQ does not collect, share, sell, or transfer Google user data to any third parties. All API requests go directly between your computer and Google's official YouTube and OAuth API endpoints.</p>
+
+    <h2>4. Google API Services User Data Policy (Limited Use)</h2>
+    <p>YQ's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>5. Revoking Access &amp; Deleting Data</h2>
+    <p>You can disconnect any channel at any time directly inside YQ (removing its locally encrypted token immediately), delete the local <code>%LOCALAPPDATA%\SongQueue</code> folder, and/or revoke YQ's access from your Google Account at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:songkunka@gmail.com">songkunka@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 YQ</span>
+    <span><a href="./">Back to Home</a></span>
+  </footer>
+</div>
+</body>
+</html>
